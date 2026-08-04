@@ -1,0 +1,1 @@
+/usr/bin/c++  -Wall -Wextra -Wpedantic -O3 -DNDEBUG -O2 -DNDEBUG -Wl,--dependency-file=CMakeFiles/bfgs_demo.dir/link.d CMakeFiles/bfgs_demo.dir/src/main.cpp.o CMakeFiles/bfgs_demo.dir/src/wrapper.cpp.o CMakeFiles/bfgs_demo.dir/src/objective.cpp.o -o bfgs_demo  libfortran_bfgs.a -lgfortran -lquadmath
