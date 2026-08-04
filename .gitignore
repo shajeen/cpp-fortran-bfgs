@@ -1,0 +1,5 @@
+build/
+.commandcode/
+*.mod
+*.a
+bfgs_demo

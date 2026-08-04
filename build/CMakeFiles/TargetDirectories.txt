@@ -1,8 +1,0 @@
-/home/ahamed/workspace/github/public/cpp-fortran-bfgs/build/CMakeFiles/fortran_bfgs.dir
-/home/ahamed/workspace/github/public/cpp-fortran-bfgs/build/CMakeFiles/bfgs_demo.dir
-/home/ahamed/workspace/github/public/cpp-fortran-bfgs/build/CMakeFiles/edit_cache.dir
-/home/ahamed/workspace/github/public/cpp-fortran-bfgs/build/CMakeFiles/rebuild_cache.dir
-/home/ahamed/workspace/github/public/cpp-fortran-bfgs/build/CMakeFiles/list_install_components.dir
-/home/ahamed/workspace/github/public/cpp-fortran-bfgs/build/CMakeFiles/install.dir
-/home/ahamed/workspace/github/public/cpp-fortran-bfgs/build/CMakeFiles/install/local.dir
-/home/ahamed/workspace/github/public/cpp-fortran-bfgs/build/CMakeFiles/install/strip.dir
