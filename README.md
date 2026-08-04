@@ -1,5 +1,8 @@
 # C++ ↔ Fortran BFGS Interoperability Demo
 
+[![CI](https://github.com/shajeen/cpp-fortran-bfgs/actions/workflows/ci.yml/badge.svg)](https://github.com/shajeen/cpp-fortran-bfgs/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 A production-quality example demonstrating how **Modern C++20** and **Fortran** interoperate in HPC and scientific computing.
 
 The Fortran BFGS optimizer minimizes the N-dimensional Rosenbrock function while the C++ layer controls the application, passes data, receives results, and benchmarks performance.
